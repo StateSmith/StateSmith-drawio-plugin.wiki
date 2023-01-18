@@ -4,9 +4,9 @@ from looking at source code:
 
 Hold ALT when clicking on the sidebar palette to put down a new vertex and automatically connect it to the currently selected vertex. You can also hold SHIFT and or CTRL to change the direction of the arrow.
 
-ALT + click: add and join downwards.
-ALT + SHIFT + click: add and join to the right.
-ALT + CTRL + click: add and join upwards.
-ALT + SHIFT + CTRL: add and join to the left.
+* ALT + click: add and join downwards.
+* ALT + SHIFT + click: add and join to the right.
+* ALT + CTRL + click: add and join upwards.
+* ALT + SHIFT + CTRL: add and join to the left.
 
 
