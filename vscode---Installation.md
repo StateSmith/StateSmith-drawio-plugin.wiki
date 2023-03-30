@@ -25,7 +25,7 @@ Enable the StateSmith plugin by editing [.vscode/settings.json:](https://github.
 
 When you open a draw.io file now, the vscode extension will prompt you if you want to load the StateSmith-drawio-plugin:
 
-![picture 2](images/vscode-drawio-ask-permission-to-load.png)  
+![image](https://user-images.githubusercontent.com/274012/228710308-5f7f7575-6e7f-4dd8-8eb6-77fc76df0910.png)
 
 Click `Allow` if you trust it. I do :)
 
