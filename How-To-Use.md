@@ -32,7 +32,7 @@ TODO
 TODO - also adding text
 
 # Delete A Shape With Connected Edges
-TODO
+`CTRL + delete` to delete a vertex and connected edges (edges are normally left hanging).
 
 # Styling Fonts
 TODO
@@ -42,3 +42,12 @@ TODO
 Note how the plugin automatically renames the state to help save you a bit of typing.
 ![clone-and-connect](https://user-images.githubusercontent.com/274012/228718272-4fde1ff3-0374-4f4f-9847-5bd7b5879439.gif)
 
+
+
+# Sidebar Tips
+Hold ALT when clicking on the sidebar palette to put down a new vertex and automatically connect it to the currently selected vertex. You can also hold SHIFT and or CTRL to change the direction of the arrow.
+
+* ALT + click: add and join downwards.
+* ALT + SHIFT + click: add and join to the right.
+* ALT + CTRL + click: add and join upwards.
+* ALT + SHIFT + CTRL: add and join to the left.
