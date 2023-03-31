@@ -25,21 +25,32 @@ Either double click on the group, or use the enter group button. This can make n
 ![enter-exit-group](https://user-images.githubusercontent.com/274012/228717291-b00aecb0-7f9e-438e-b4e8-54d169576a01.gif)
 
 # Group States
+Hold either CTRL or SHIFT and select multiple states. Then use the `Group` command. The `Group` command is available via CTRL+G, from the right click context menu, or the top tool bar under `Arrange > Group`.
+
 ![group-states](https://user-images.githubusercontent.com/274012/229120261-3a3dd80a-278c-48b6-ac88-82236cfbd9f1.gif)
 
 
 
 # Adding Shapes From Sidebar
+You can either drag shapes in from the sidebar or just click on them.
+
 ![drag-in](https://user-images.githubusercontent.com/274012/229119805-2157d954-0c47-403b-8d2a-0bca77fe034a.gif)
 
 
 # Connecting Shapes
+Hover over a shape to see its connection points. Then use those connection points to connect to another shape. You can also [customize the connection points](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/29).
+
 ![add-transitions](https://user-images.githubusercontent.com/274012/229119836-9f2afc9d-4237-4cc0-a39b-e36bae7d9337.gif)
 
 # Editing Labels
+* Shape label: Double click it or use F2.
+* Transition label: select it and start typing or use F2.
+
 ![editing-labels](https://user-images.githubusercontent.com/274012/229120032-4a523168-2f7c-4d7a-8df5-cd30a674d094.gif)
 
-# Repositions Labels
+# Reposition Transition Labels
+Select a transition, then use the diamond control.
+
 ![reposition-labels](https://user-images.githubusercontent.com/274012/229120181-6389ec6e-fe07-401d-b5b5-b6c87f7e0ba6.gif)
 
 
@@ -47,15 +58,25 @@ Either double click on the group, or use the enter group button. This can make n
 # Delete A Shape With Connected Edges
 `CTRL + delete` to delete a vertex and connected edges (edges are normally left hanging).
 
+
+
 # Styling Fonts
+Style the fonts however you want, but [don't style their outer shape though](https://github.com/StateSmith/StateSmith/wiki/draw.io:-styling-restrictions).
+
 ![style-fonts](https://user-images.githubusercontent.com/274012/229119896-f7e46f5f-f191-4852-8233-3bef2b364b06.gif)
 
 
 
 # Clone And Connect
 Note how the plugin automatically renames the state to help save you a bit of typing.
+
 ![clone-and-connect](https://user-images.githubusercontent.com/274012/228718272-4fde1ff3-0374-4f4f-9847-5bd7b5879439.gif)
 
+
+# Sketch Style And Rounded Corners
+The sketch style looks pretty fun. Might be nice for an online tutorial.
+
+![sketch-style](https://user-images.githubusercontent.com/274012/229131118-0dab7dcd-762c-4ba2-9dc9-3f4ed5fda043.gif)
 
 
 # Sidebar Tips
