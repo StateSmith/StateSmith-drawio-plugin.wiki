@@ -12,7 +12,8 @@ Hold the right mouse button or scroll wheel button while moving the mouse to pan
 # Styling
 Feel free to style the shapes however you want.
 
-![styling](https://user-images.githubusercontent.com/274012/228713657-a2e0d690-675b-4572-b3ab-9800562faffa.gif)
+![styling-2](https://user-images.githubusercontent.com/274012/229120306-bf62e282-1c88-4d4d-9327-b098e11068fc.gif)
+
 
 A state's nested text node has [some restrictions](https://github.com/StateSmith/StateSmith/wiki/draw.io:-styling-restrictions) so that StateSmith can parse the design properly.
 
@@ -23,19 +24,32 @@ Either double click on the group, or use the enter group button. This can make n
 
 ![enter-exit-group](https://user-images.githubusercontent.com/274012/228717291-b00aecb0-7f9e-438e-b4e8-54d169576a01.gif)
 
+# Group States
+![group-states](https://user-images.githubusercontent.com/274012/229120261-3a3dd80a-278c-48b6-ac88-82236cfbd9f1.gif)
+
 
 
 # Adding Shapes From Sidebar
-TODO
+![drag-in](https://user-images.githubusercontent.com/274012/229119805-2157d954-0c47-403b-8d2a-0bca77fe034a.gif)
+
 
 # Connecting Shapes
-TODO - also adding text
+![add-transitions](https://user-images.githubusercontent.com/274012/229119836-9f2afc9d-4237-4cc0-a39b-e36bae7d9337.gif)
+
+# Editing Labels
+![editing-labels](https://user-images.githubusercontent.com/274012/229120032-4a523168-2f7c-4d7a-8df5-cd30a674d094.gif)
+
+# Repositions Labels
+![reposition-labels](https://user-images.githubusercontent.com/274012/229120181-6389ec6e-fe07-401d-b5b5-b6c87f7e0ba6.gif)
+
+
 
 # Delete A Shape With Connected Edges
 `CTRL + delete` to delete a vertex and connected edges (edges are normally left hanging).
 
 # Styling Fonts
-TODO
+![style-fonts](https://user-images.githubusercontent.com/274012/229119896-f7e46f5f-f191-4852-8233-3bef2b364b06.gif)
+
 
 
 # Clone And Connect
