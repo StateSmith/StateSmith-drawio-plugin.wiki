@@ -80,6 +80,8 @@ The sketch style looks pretty fun. Might be nice for an online tutorial.
 
 
 # Sidebar Tips
+
+## Adding a Boatload of Connected States
 Hold ALT when clicking on the sidebar palette to put down a new vertex and automatically connect it to the currently selected vertex. You can also hold SHIFT and or CTRL to change the direction of the arrow.
 
 * ALT + click: add and join downwards.
