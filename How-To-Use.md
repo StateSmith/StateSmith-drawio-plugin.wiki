@@ -42,6 +42,12 @@ Hover over a shape to see its connection points. Then use those connection point
 
 ![add-transitions](https://user-images.githubusercontent.com/274012/229119836-9f2afc9d-4237-4cc0-a39b-e36bae7d9337.gif)
 
+
+# Edge Waypoints
+![edge-waypoints](https://user-images.githubusercontent.com/274012/229260155-c9581cca-9a73-473a-9cc8-e8343641d719.gif)
+
+
+
 # Editing Labels
 * Shape label: Double click it or use F2.
 * Transition label: select it and start typing or use F2.
