@@ -90,3 +90,9 @@ Hold ALT when clicking on the sidebar palette to put down a new vertex and autom
 * ALT + SHIFT + click: add and join to the right.
 * ALT + CTRL + click: add and join upwards.
 * ALT + SHIFT + CTRL: add and join to the left.
+
+## Scratchpad
+> The scratchpad is your personal shape library where you can add the styled shapes or groups of shapes that you use the most often. You can drag a shape/group of shapes from the drawing canvas onto your scratchpad, and then drag new copies from the scratchpad back onto the drawing canvas whenever you need them.
+
+https://drawio.freshdesk.com/support/solutions/articles/16000042367-use-the-scratchpad-in-diagrams-net
+
