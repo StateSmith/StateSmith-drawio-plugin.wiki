@@ -46,6 +46,8 @@ Hover over a shape to see its connection points. Then use those connection point
 * Shape label: Double click it or use F2.
 * Transition label: select it and start typing or use F2.
 
+Use `CTRL+ENTER` to finish editing, or click somewhere else.
+
 ![editing-labels](https://user-images.githubusercontent.com/274012/229120032-4a523168-2f7c-4d7a-8df5-cd30a674d094.gif)
 
 # Reposition Transition Labels
