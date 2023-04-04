@@ -81,6 +81,15 @@ Note how the plugin automatically renames the state to help save you a bit of ty
 ![clone-and-connect](https://user-images.githubusercontent.com/274012/228718272-4fde1ff3-0374-4f4f-9847-5bd7b5879439.gif)
 
 
+# Clone With Move
+Hold `CTRL` while moving a shape to clone it.
+
+![move-and-clone](https://user-images.githubusercontent.com/274012/229667250-5988af03-4af6-49cb-bf39-803d85c66622.gif)
+
+
+
+
+
 # Sketch Style And Rounded Corners
 The sketch style looks pretty fun. Might be nice for an online tutorial.
 
