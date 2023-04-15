@@ -8,8 +8,7 @@ Look under assets and select the .js file.
 
 <details>
   <summary>Click here to see gif</summary>
-
-![picture 1](images/getting-the-asset.gif)  
+![getting-the-asset](https://user-images.githubusercontent.com/274012/232241943-4a2dbd05-95d1-44a9-9385-e431aa4ec16b.gif)
 </details>
 
 Move the .js file to your vscode project dir (or somewhere else if you adjust the below path to match).
