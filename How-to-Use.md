@@ -1,4 +1,4 @@
-# draw.io cheat sheet
+# Shortcuts Cheat Sheet
 https://drawio-app.com/blog/draw-io-diagramming-in-confluence-cheat-sheets-for-beginners/#
 
 # Make Some Space
