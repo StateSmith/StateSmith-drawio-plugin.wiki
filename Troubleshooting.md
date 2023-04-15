@@ -5,6 +5,13 @@ Sometimes StateSmith will complain about a drawing element in your diagram. Mayb
 Exception DrawIoException : Unterminated edge (no target). Edge diagram id:`32`, label:`DIM`
 ```
 
+## Easy with version plugin v0.6.0+
+Plugin version 0.6.0 added the ability to easily jump to any diagram element based on its ID. Even if it is inside a collapsed group.
+
+![find-by-id](https://user-images.githubusercontent.com/274012/232246929-ffe5ba5e-f199-4590-91f5-e6a1fc90ae6c.gif)
+
+
+## Using older plugin
 In many cases, you can find the problem by the label or other info, but sometimes you need to look at the draw.io XML file to find the offending element by Id.
 
 ```xml
