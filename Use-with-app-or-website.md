@@ -1,3 +1,7 @@
+Benefits to this workflow:
+* vscode doesn't yet support multiple monitors. You can use the offline draw.io app so that one monitor has your diagram, and the other has your other code. This would probably be the best for C# developers that want to use Visual Studio.
+
+
 # Using plugin with draw.io online https://app.diagrams.net/
 You can copy the contents of `StateSmith-drawio-plugin-<version>.js` and paste directly into your browsers developer console to load the plugin.
 
