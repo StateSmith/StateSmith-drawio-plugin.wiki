@@ -1,6 +1,3 @@
-# Shortcuts Cheat Sheet
-https://drawio-app.com/blog/draw-io-diagramming-in-confluence-cheat-sheets-for-beginners/#
-
 # Make Some Space
 It can be helpful to collapse the sidebars (especially if working on a laptop).
 
@@ -97,6 +94,12 @@ Hold `CTRL` while moving a shape to clone it.
 The sketch style looks pretty fun. Might be nice for an online tutorial.
 
 ![sketch-style](https://user-images.githubusercontent.com/274012/229131118-0dab7dcd-762c-4ba2-9dc9-3f4ed5fda043.gif)
+
+# Shortcuts Cheat Sheet
+https://drawio-app.com/blog/draw-io-diagramming-in-confluence-cheat-sheets-for-beginners/#
+
+
+
 
 
 # Sidebar Tips
