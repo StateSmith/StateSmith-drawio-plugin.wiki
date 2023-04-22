@@ -15,3 +15,7 @@ You can copy the contents of `StateSmith-drawio-plugin-<version>.js` and paste d
 ![use-online](https://user-images.githubusercontent.com/274012/213779641-c44d43ec-3490-4b53-ad29-08bf86f2c28b.gif)
 
 You can also save a snippet as shown in [this video](https://www.youtube.com/watch?v=04EShKOB96c&ab_channel=StateSmith) to make it more convenient.
+
+
+# draw.io for confluence can't load plugins
+Limitation of draw.io. I don't think there's much we can do there. Just download the diagram from confluence and edit offline if you want to use the StateSmith plugin.
