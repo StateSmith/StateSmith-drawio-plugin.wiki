@@ -1,3 +1,8 @@
+# Major Known Issues
+We occasionally hit either draw.io bugs or vscode draw.io bugs. Check the [issues](https://github.com/StateSmith/StateSmith-drawio-plugin/issues) page.
+
+* Plugin won't load under WSL. See [issue 18](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/18).
+
 # Install vscode draw.io extension
 Install vscode draw.io extension: https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio
 
@@ -32,3 +37,17 @@ Click `Allow` if you trust it. I do :)
 
 You should only have to do this once. The vscode-drawio extension will remember your choice. You will, however, get another prompt if you alter the plugin .js file or load a new one.
 
+
+# Troubleshooting
+If you are having trouble getting the plugin to load, double check your paths and also check the [issues](https://github.com/StateSmith/StateSmith-drawio-plugin/issues) page.
+
+If none of that helps, please contact us or open a bug report and we'll do our best to help. You can try using the [draw.io offline app or website](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website).
+
+## Developer Tools
+You might see a useful error message by opening the vscode `Developer Tools`.
+
+![image](https://user-images.githubusercontent.com/274012/233791416-07ec2dc9-ab8d-4e93-b3ef-130195243f19.png)
+
+Note! On my vscode install, I see a number of errors which are totally unrelated to our plugin. The below image shows messages you should expect to see when you open a draw.io diagram and our StateSmith plugin loads.
+
+![image](https://user-images.githubusercontent.com/274012/233791904-5531b2d5-1b0a-48ee-ad51-e2985863bc2c.png)
