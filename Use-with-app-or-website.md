@@ -9,7 +9,7 @@ Benefits to this workflow:
 [![image](https://user-images.githubusercontent.com/274012/233795981-473f5f18-a928-4325-9abe-e0dbac76d97e.png)](https://www.youtube.com/watch?v=04EShKOB96c&ab_channel=StateSmith)
 
 
-# Using plugin with draw.io online https://app.diagrams.net/
+# Using plugin with draw.io website
 You can copy the contents of `StateSmith-drawio-plugin-<version>.js` and paste directly into your browsers developer console to load the plugin.
 
 ![use-online](https://user-images.githubusercontent.com/274012/213779641-c44d43ec-3490-4b53-ad29-08bf86f2c28b.gif)
