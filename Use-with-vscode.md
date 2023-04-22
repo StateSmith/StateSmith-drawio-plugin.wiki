@@ -7,16 +7,8 @@ We occasionally hit either draw.io bugs or vscode draw.io bugs. Check the [issue
 Install vscode draw.io extension: https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio
 
 # Setup vscode project to use StateSmith-drawio-plugin
-Download the StateSmith plugin file you want to use from https://github.com/StateSmith/StateSmith-drawio-plugin/releases
+Download the StateSmith plugin .js file (like `StateSmith-drawio-plugin-v0.6.0.js`) you want to use from the [releases page](https://github.com/StateSmith/StateSmith-drawio-plugin/releases). Look [under Assets](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Downloading-a-release).
 
-Look under assets and select the .js file.
-
-<details>
-  <summary>Click here to see gif</summary>
-
-![getting-the-asset](https://user-images.githubusercontent.com/274012/232241943-4a2dbd05-95d1-44a9-9385-e431aa4ec16b.gif)
-
-</details>
 
 Move the .js file to your vscode project dir (or somewhere else if you adjust the below path to match).
 
@@ -51,3 +43,5 @@ You might see a useful error message by opening the vscode `Developer Tools`.
 Note! On my vscode install, I see a number of errors which are totally unrelated to our plugin. The below image shows messages you should expect to see when you open a draw.io diagram and our StateSmith plugin loads.
 
 ![image](https://user-images.githubusercontent.com/274012/233791904-5531b2d5-1b0a-48ee-ad51-e2985863bc2c.png)
+
+*Ugg... I can't believe I have a [typo](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/35) in the above image `StatSmith` 😛*
