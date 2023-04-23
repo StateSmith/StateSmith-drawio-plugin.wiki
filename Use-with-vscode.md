@@ -1,3 +1,5 @@
+This workflow is really great for users that want to do everything from a single window. One IDE to rule them all?
+
 # Major Known Issues
 We occasionally hit either draw.io bugs or vscode draw.io bugs. Check the [issues](https://github.com/StateSmith/StateSmith-drawio-plugin/issues) page.
 
