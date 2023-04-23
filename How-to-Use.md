@@ -87,8 +87,16 @@ Hold `CTRL` while moving a shape to clone it.
 ![move-and-clone](https://user-images.githubusercontent.com/274012/229667250-5988af03-4af6-49cb-bf39-803d85c66622.gif)
 
 
+# Floating vs Fixed Connections
+https://www.youtube.com/watch?v=xM04I-WVXlE&ab_channel=draw.io
 
+[![image](https://user-images.githubusercontent.com/274012/233869408-d6677ba3-ca69-41b8-9f94-eb74a8cf258b.png)](https://www.youtube.com/watch?v=xM04I-WVXlE&ab_channel=draw.io)
 
+# Edit Vertex Geometry
+`CTRL + SHIFT + M` To bring up dialog. Useful to resize all selected states at once.
+
+[![image](https://user-images.githubusercontent.com/274012/233869446-8a20a4b1-4f40-4499-ae53-098419c63e9b.png)
+](https://www.youtube.com/watch?v=AdiGnkpzZsk&ab_channel=draw.io)
 
 # Sketch Style And Rounded Corners
 The sketch style looks pretty fun. Might be nice for an online tutorial.
