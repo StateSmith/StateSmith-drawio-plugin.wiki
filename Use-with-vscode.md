@@ -1,7 +1,9 @@
 # Major Known Issues
 We occasionally hit either draw.io bugs or vscode draw.io bugs. Check the [issues](https://github.com/StateSmith/StateSmith-drawio-plugin/issues) page.
 
-* Plugin won't load under WSL. See [issue 18](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/18).
+> Plugin won't load under WSL. See [issue 18](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/18).
+
+If you run into problems, consider using the [draw.io offline app instead](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website).
 
 # Install vscode draw.io extension
 Install the very popular [vscode draw.io extension](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio).
