@@ -4,6 +4,8 @@ Benefits of this workflow:
 * Easily double click a `.drawio` file to launch the draw.io app.
 
 # Using plugin with draw.io offline application
+Download installer from [draw.io github releases](https://github.com/jgraph/drawio-desktop/releases/).
+
 [This video](https://www.youtube.com/watch?v=04EShKOB96c&ab_channel=StateSmith) shows you how to easily setup the draw.io offline application to use the StateSmith plugin.
 
 
