@@ -1,28 +1,26 @@
 Welcome to the StateSmith-drawio-plugin wiki!
 
-You can use the StateSmith plugin with the draw.io offline application or with vscode. Both are supported although a number of users are finding problems with the draw.io vscode extension (not made by us).
+You can use the StateSmith plugin with the [draw.io offline application](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website) or with a [vscode extension](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-vscode).
+
+Both are supported although a number of new users are reporting problems with the vscode extension (not made by us).
 
 # [draw.io offline app](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website)
-[Use with draw.io offline app or website](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website).
-
 Pros:
-* Supports multiple monitors.
-* More stable than vscode draw.io extension. Also receives bug fixes much faster.
-* Double click a `.drawio` file to launch the draw.io editor.
+* Supports multiple monitors. Diagram on one monitor, code on another (if you want).
+* More stable than vscode draw.io extension. Receives bug fixes much faster.
+* Double click a `.drawio` file to launch the draw.io offline app.
 
 Cons:
-* Takes a minute to setup.
-* Requires 3 clicks to run plugin every time you launch the draw.io editor.
+* Takes 2 minutes to download and install our plugin. Only needs to be done once.
+* Requires 3 clicks to run our plugin every time the draw.io offline app is launched.
 
-# [vscode draw.io extension](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-vscode)
-[Use with vscode](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-vscode).
-
+# [draw.io vscode extension](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-vscode)
 Pros:
 * Automatically loads our StateSmith plugin.
-* Loads within vscode editor. One editor to rule them all.
+* Loads within vscode. One IDE to rule them all?
 
 Cons:
-* More likely to run into issues.
+* More likely to run into [issues](https://github.com/hediet/vscode-drawio).
 
 # More Info
-See sidebar pages.
+See additional wiki pages in the sidebar.
