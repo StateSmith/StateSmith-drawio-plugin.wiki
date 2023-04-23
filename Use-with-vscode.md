@@ -4,7 +4,10 @@ We occasionally hit either draw.io bugs or vscode draw.io bugs. Check the [issue
 * Plugin won't load under WSL. See [issue 18](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/18).
 
 # Install vscode draw.io extension
-Install vscode draw.io extension: https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio
+Install the very popular [vscode draw.io extension](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio).
+
+[![image](https://user-images.githubusercontent.com/274012/233817474-629e16f2-604a-48e8-9ed6-b038b3f471c3.png)
+](https://marketplace.visualstudio.com/items?itemName=hediet.vscode-drawio)
 
 # Setup vscode project to use StateSmith-drawio-plugin
 Download the StateSmith plugin .js file (like `StateSmith-drawio-plugin-v0.6.0.js`) you want to use from the [releases page](https://github.com/StateSmith/StateSmith-drawio-plugin/releases). Look [under Assets](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Downloading-a-release).
@@ -25,7 +28,7 @@ When you open a draw.io file now, the vscode extension will prompt you if you wa
 
 ![image](https://user-images.githubusercontent.com/274012/228710308-5f7f7575-6e7f-4dd8-8eb6-77fc76df0910.png)
 
-Click `Allow` if you trust it. I do :)
+Click `Allow` if you trust it. I do :) You can easily review and modify the source.
 
 You should only have to do this once. The vscode-drawio extension will remember your choice. You will, however, get another prompt if you alter the plugin .js file or load a new one.
 
@@ -33,7 +36,7 @@ You should only have to do this once. The vscode-drawio extension will remember 
 # Troubleshooting
 If you are having trouble getting the plugin to load, double check your paths and also check the [issues](https://github.com/StateSmith/StateSmith-drawio-plugin/issues) page.
 
-If none of that helps, please contact us or open a bug report and we'll do our best to help. You can try using the [draw.io offline app or website](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website).
+If none of that helps, please contact us or open a bug report and we'll do our best to help. You can also use the [draw.io offline app or website](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website).
 
 ## Developer Tools
 You might see a useful error message by opening the vscode `Developer Tools`.
