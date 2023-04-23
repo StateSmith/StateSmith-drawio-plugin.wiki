@@ -38,9 +38,18 @@ You can either drag shapes in from the sidebar or just click on them.
 
 
 # Connecting Shapes
-Hover over a shape to see its connection points. Then use those connection points to connect to another shape. You can also [customize the connection points](https://github.com/StateSmith/StateSmith-drawio-plugin/issues/29).
+Hover over a shape to see its connection points. Then use those connection points to connect to another shape.
 
 ![add-transitions](https://user-images.githubusercontent.com/274012/229119836-9f2afc9d-4237-4cc0-a39b-e36bae7d9337.gif)
+
+
+
+# Add Shape Connection Points
+[4:36 minute video](https://www.youtube.com/watch?v=GCd38a2NsQQ&ab_channel=StateSmith).
+
+[![image](https://user-images.githubusercontent.com/274012/233871376-ccff4bd7-d02e-4e3a-9891-9299fa15db11.png)](https://www.youtube.com/watch?v=GCd38a2NsQQ&ab_channel=StateSmith)
+
+
 
 
 # Edge Waypoints
