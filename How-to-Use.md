@@ -98,13 +98,7 @@ The sketch style looks pretty fun. Might be nice for an online tutorial.
 # Shortcuts Cheat Sheet
 https://drawio-app.com/blog/draw-io-diagramming-in-confluence-cheat-sheets-for-beginners/#
 
-
-
-
-
-# Sidebar Tips
-
-## Adding a Boatload of Connected States
+# Adding a Boatload of Connected States
 Hold ALT when clicking on the sidebar palette to put down a new vertex and automatically connect it to the currently selected vertex. You can also hold SHIFT and or CTRL to change the direction of the arrow.
 
 * ALT + click: add and join downwards.
@@ -112,8 +106,10 @@ Hold ALT when clicking on the sidebar palette to put down a new vertex and autom
 * ALT + CTRL + click: add and join upwards.
 * ALT + SHIFT + CTRL: add and join to the left.
 
-## Scratchpad
+# Scratchpad
 > The scratchpad is your personal shape library where you can add the styled shapes or groups of shapes that you use the most often. You can drag a shape/group of shapes from the drawing canvas onto your scratchpad, and then drag new copies from the scratchpad back onto the drawing canvas whenever you need them.
 
 https://drawio.freshdesk.com/support/solutions/articles/16000042367-use-the-scratchpad-in-diagrams-net
 
+# draw.io tutorials
+https://drawio-app.com/tutorials/
