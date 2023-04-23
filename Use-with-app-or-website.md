@@ -1,5 +1,6 @@
-Benefits to this workflow:
+Benefits of this workflow:
 * Supports multiple monitors. vscode doesn't yet support multiple monitors. You can use the offline draw.io app so that one monitor has your diagram, and the other has your other code. This would probably be the best for C# developers that want to use Visual Studio.
+* More stable than vscode draw.io extension. Receives bug fixes much faster.
 * Easily double click a `.drawio` file to launch the draw.io app.
 
 # Using plugin with draw.io offline application
