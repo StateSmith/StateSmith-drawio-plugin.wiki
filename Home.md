@@ -22,5 +22,8 @@ Pros:
 Cons:
 * More likely to run into [issues](https://github.com/hediet/vscode-drawio).
 
+# Don't want to use plugin?
+That's cool too. See [this page](https://github.com/StateSmith/StateSmith/wiki/draw.io).
+
 # More Info
 See additional wiki pages in the sidebar.
