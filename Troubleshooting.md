@@ -28,5 +28,3 @@ However, if you are using an image like `MySm.drawio.svg`, you can't easily see 
 You can also see the Diagram Id of specific elements in draw.io:
 
 ![image](https://user-images.githubusercontent.com/274012/229246378-7fbd9566-96bc-4445-b26a-cf80c05fdf4f.png)
-
-It would be awesome to add a "Find By Id" feature to our plugin.
