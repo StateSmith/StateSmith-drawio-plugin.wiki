@@ -30,6 +30,11 @@ Hold either CTRL or SHIFT and select multiple states. Then use the `Group` comma
 ![group-states](https://user-images.githubusercontent.com/274012/229120261-3a3dd80a-278c-48b6-ac88-82236cfbd9f1.gif)
 
 
+# Visually Collapse A State
+Press the small `-` button in the top left corner to visually collapse a state/group. Your design functions the exact same way regardless of whether a state is visually expanded or collapsed. This is a very useful feature for when your state machines start to get larger.
+
+![collaspe-state](https://github.com/StateSmith/StateSmith-drawio-plugin/assets/274012/8009507b-b165-4b61-8a47-2f7433014352)
+
 
 # Adding Shapes From Sidebar
 You can either drag shapes in from the sidebar or just click on them.
