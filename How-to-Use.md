@@ -33,9 +33,9 @@ Hold either CTRL or SHIFT and select multiple states. Then use the `Group` comma
 # Visually Collapse A State
 Press the small `-` button in the top left corner to visually collapse a state/group. Your design functions the exact same way regardless of whether a state is visually expanded or collapsed. When state machines start to get large and some level of abstraction is needed, simply collapse the state and leave it collapsed.
 
-Tip: entry and exit points are very useful with collapsed states.
+> Tip: entry and exit points are very useful with collapsed states.
 
-See `Copy Paste Size` for another way of achieving this effect.
+See `Copy Paste Size` for a simple way of keeping the shape the same size.
 
 ![collaspe-state](https://github.com/StateSmith/StateSmith-drawio-plugin/assets/274012/8009507b-b165-4b61-8a47-2f7433014352)
 
