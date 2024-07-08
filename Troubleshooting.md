@@ -30,5 +30,19 @@ You can also see the Diagram Id of specific elements in draw.io:
 ![image](https://user-images.githubusercontent.com/274012/229246378-7fbd9566-96bc-4445-b26a-cf80c05fdf4f.png)
 
 
+
+# View diagram XML
+You sometimes may need to look at the draw.io XML to troubleshoot an issue.
+
+If you are using a draw.io diagram like `MySm.drawio`, you can usually just open that file to view the diagram XML.
+
+However, if you are using an image like `MySm.drawio.svg` or draw.io file compression is enabled, you can't easily see the diagram XML in the file as it is encoded. Instead, click on `Extras > Edit Diagram...` to view the diagram XML.
+
+I then copy that text and paste it into a text editor to view easier.
+
+![troubleshoot-find-id](https://user-images.githubusercontent.com/274012/229244782-69f95620-045b-4965-8074-ddbf77ac2fb4.gif)
+
+
+
 # Main Troubleshooting Wiki
 https://github.com/StateSmith/StateSmith/wiki/Troubleshooting
