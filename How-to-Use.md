@@ -8,6 +8,10 @@ Hold the right mouse button or scroll wheel button while moving the mouse to pan
 
 ![pan](https://user-images.githubusercontent.com/274012/228716949-10e418a5-f66c-4913-bd6b-eb8a3e375579.gif)
 
+# Zoom Extents
+Hit `enter` or zoom toolbar.
+
+![image](https://github.com/user-attachments/assets/e24f02fe-84b9-48a3-9fd2-aa8ead34b250)
 
 # Styling
 Feel free to style the shapes however you want.
@@ -18,11 +22,23 @@ Feel free to style the shapes however you want.
 A state's nested text node has [some restrictions](https://github.com/StateSmith/StateSmith/wiki/draw.io:-styling-restrictions) so that StateSmith can parse the design properly.
 
 
+# Enter/Exit A Group [without plugin]
+Hotkeys:
+* enter a group: `CTRL+SHIFT+END`
+* exit a group: `CTRL+SHIFT+HOME`
+* exit to root: `SHIFT+HOME`
 
-# Enter/Exit A Group
+Or use `Arrange > Layout` menu.
+
+![image](https://github.com/user-attachments/assets/ff9f1bff-7336-4d3f-870d-223e04b811ed)
+
+
+# Enter/Exit A Group [with plugin]
 Either double click on the group, or use the enter group button. This can make navigating easier.
 
 ![enter-exit-group](https://user-images.githubusercontent.com/274012/228717291-b00aecb0-7f9e-438e-b4e8-54d169576a01.gif)
+
+
 
 # Group States
 Hold either CTRL or SHIFT and select multiple states. Then use the `Group` command. The `Group` command is available via CTRL+G, from the right click context menu, or the top tool bar under `Arrange > Group`.
@@ -127,6 +143,10 @@ https://www.youtube.com/watch?v=xM04I-WVXlE&ab_channel=draw.io
 The sketch style looks pretty fun. Might be nice for an online tutorial.
 
 ![sketch-style](https://user-images.githubusercontent.com/274012/229131118-0dab7dcd-762c-4ba2-9dc9-3f4ed5fda043.gif)
+
+# Change Between Pages
+* `CTRL+SHIFT+PG_UP`
+* `CTRL+SHIFT+PG_DOWN`
 
 # Shortcuts Cheat Sheet
 https://drawio-app.com/blog/draw-io-diagramming-in-confluence-cheat-sheets-for-beginners/#
