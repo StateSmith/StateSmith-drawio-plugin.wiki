@@ -15,6 +15,8 @@ Cons:
 * Requires 3 clicks to run our plugin every time the draw.io offline app is launched.
 
 # [UNOFFICIAL draw.io vscode extension](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-vscode)
+Not recommended for beginners. Start with the stable official draw.io program.
+
 Pros:
 * Automatically loads our StateSmith plugin.
 * Loads within vscode which can be really nice.
