@@ -18,8 +18,8 @@ Cons:
 Not recommended for beginners. Start with the stable official draw.io program.
 
 Pros:
-* Automatically loads our StateSmith plugin.
 * Loads within vscode which can be really nice.
+* Can be setup to automatically load our StateSmith plugin (if you want).
 
 Cons:
 * Rarely updated and has numerous bugs.
