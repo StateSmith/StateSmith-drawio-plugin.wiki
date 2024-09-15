@@ -3,10 +3,16 @@ Benefits of this workflow:
 * More stable than vscode draw.io extension. Receives bug fixes much faster.
 * Easily double click a `.drawio` file to launch the draw.io app.
 
+
 # Using plugin with draw.io offline application
-Download installer from [draw.io github releases](https://github.com/jgraph/drawio-desktop/releases/).
+1. If you haven't already installed the draw.io offline app, download it from [draw.io github releases](https://github.com/jgraph/drawio-desktop/releases/).
+2. Download [StateSmith-drawio.plugin js file](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Downloading-a-release).
+3. Add [plugin to draw.io](https://youtu.be/04EShKOB96c?si=riFi3U9YcWOBYARH&t=112).
+
 
 [This video](https://www.youtube.com/watch?v=04EShKOB96c&ab_channel=StateSmith) shows you how to easily setup the draw.io offline application to use the StateSmith plugin.
+
+
 
 
 [![image](https://user-images.githubusercontent.com/274012/233795981-473f5f18-a928-4325-9abe-e0dbac76d97e.png)](https://www.youtube.com/watch?v=04EShKOB96c&ab_channel=StateSmith)
