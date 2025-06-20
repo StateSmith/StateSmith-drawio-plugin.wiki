@@ -1,3 +1,8 @@
+# ⚠️ Should you use this plugin?
+[See here.](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Plugin-Status)
+
+<br><br>
+
 # See Standard draw.io Tips First
 https://github.com/StateSmith/StateSmith/wiki/draw.io:-tips
 
