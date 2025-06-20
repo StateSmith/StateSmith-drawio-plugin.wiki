@@ -1,3 +1,5 @@
+# ⚠️ NOTE! [See status page](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Plugin-Status).
+
 `draw.io` is amazing, but currently lacks functionality for nested/hierarchical state machine designs. You might not care if you are working with a relatively flat state machine.
 
 The core StateSmith library that reads `draw.io` files does not require use of this plugin. It's just handy.
