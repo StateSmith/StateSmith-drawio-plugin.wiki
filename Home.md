@@ -1,3 +1,9 @@
+# ⚠️ Should you use this plugin?
+[See here.](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Plugin-Status)
+
+<br><br>
+
+# About
 Welcome to the StateSmith-drawio-plugin wiki!
 
 You can use the StateSmith plugin with the [draw.io offline application](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-app-or-website) or with a [vscode extension](https://github.com/StateSmith/StateSmith-drawio-plugin/wiki/Use-with-vscode).
