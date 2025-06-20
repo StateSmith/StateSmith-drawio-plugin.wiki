@@ -1,5 +1,7 @@
 # ⚠️ NOTE! Prefer "vanilla" draw.io
-The plugin adds some convenience functions that are handy in really large diagrams with lots of nesting, but you don't need it.
+You don't need this plugin.
+
+It just adds some convenience functions that are handy in really large diagrams with lots of nesting.
 
 Reasons to avoid:
 
