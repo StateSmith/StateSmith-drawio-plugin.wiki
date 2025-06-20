@@ -1,4 +1,4 @@
-# NOTE! Prefer "vanilla" draw.io
+# ⚠️ NOTE! Prefer "vanilla" draw.io
 I would suggest just using regular draw.io **without** the StateSmith plugin if you can. 
 
 The plugin adds some convenience functions (that are handy in really large diagrams with lots of nesting), but you don't need it.
